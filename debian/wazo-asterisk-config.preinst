@@ -1,0 +1,17 @@
+#!/bin/sh
+
+set -e
+
+case "$1" in
+    install|upgrade)
+        # Unmodified copy from the prometheus exporter plugin before 1.0.0, which dpkg would ask about
+        conf=/etc/asterisk/prometheus.conf
+        if [ -f "$conf" ] && [ "$(md5sum "$conf" | cut -d' ' -f1)" = df6f700fb48858a74c3c206b1812b202 ]; then
+            rm -f "$conf"
+        fi
+        ;;
+esac
+
+#DEBHELPER#
+
+exit 0
