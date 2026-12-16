@@ -1,3 +1,5 @@
 rm_conffile /etc/asterisk/meetme.conf 26.02
 rm_conffile /etc/asterisk/meetme.d/01-wazo.conf 26.02
 rm_conffile /etc/asterisk/modules.conf 26.02
+rm_conffile /etc/asterisk/sip.conf 27.01
+rm_conffile /etc/asterisk/sip.d/01-wazo.conf 27.01
